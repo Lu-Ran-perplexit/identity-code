@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/icon_paper"/>
+    <foreground>
+        <!-- The launcher adds an 18dp overscan on a 108dp adaptive layer. -->
+        <inset android:inset="16.6667%">
+            <bitmap android:src="@drawable/identity_art" android:gravity="fill" android:filter="true"/>
+        </inset>
+    </foreground>
+</adaptive-icon>

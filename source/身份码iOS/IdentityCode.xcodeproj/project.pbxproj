@@ -1,0 +1,199 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+/* Begin PBXBuildFile section */
+		147300000000000000000001 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 147300000000000000000011; };
+		147300000000000000000002 /* IdentityViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 147300000000000000000012; };
+		147300000000000000000003 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 147300000000000000000013; };
+		147300000000000000000004 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 147300000000000000000014; };
+		147300000000000000000005 /* launch.js in Resources */ = {isa = PBXBuildFile; fileRef = 147300000000000000000015; };
+		147300000000000000000006 /* Motion preview in Resources */ = {isa = PBXBuildFile; fileRef = 147300000000000000000016; };
+		147300000000000000000007 /* Shared lettering in Resources */ = {isa = PBXBuildFile; fileRef = 147300000000000000000017; };
+		147300000000000000000008 /* Shared web hooks in Resources */ = {isa = PBXBuildFile; fileRef = 147300000000000000000018; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		147300000000000000000011 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		147300000000000000000012 /* IdentityViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IdentityViewController.swift; sourceTree = "<group>"; };
+		147300000000000000000013 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		147300000000000000000014 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		147300000000000000000015 /* launch.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = launch.js; sourceTree = "<group>"; };
+		147300000000000000000016 /* Motion preview */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = "身份码-动效预览.html"; path = "../身份码动效/身份码-动效预览.html"; sourceTree = SOURCE_ROOT; };
+		147300000000000000000017 /* Shared lettering */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = lettering.json; path = "../身份码安卓/app/src/main/assets/lettering.json"; sourceTree = SOURCE_ROOT; };
+		147300000000000000000018 /* Shared web hooks */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = android.js; path = "../身份码安卓/app/src/main/assets/android.js"; sourceTree = SOURCE_ROOT; };
+		147300000000000000000019 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		14730000000000000000001A /* IdentityCode.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = IdentityCode.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		147300000000000000000021 = {
+			isa = PBXGroup;
+			children = (
+				147300000000000000000011,
+				147300000000000000000012,
+				147300000000000000000013,
+				147300000000000000000014,
+				147300000000000000000015,
+				147300000000000000000019,
+				147300000000000000000022 /* Shared UI */,
+				147300000000000000000023 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		147300000000000000000022 /* Shared UI */ = {
+			isa = PBXGroup;
+			children = (
+				147300000000000000000016,
+				147300000000000000000017,
+				147300000000000000000018,
+			);
+			name = "Shared UI";
+			sourceTree = "<group>";
+		};
+		147300000000000000000023 /* Products */ = {
+			isa = PBXGroup;
+			children = (14730000000000000000001A /* IdentityCode.app */,);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		147300000000000000000031 /* IdentityCode */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 147300000000000000000063;
+			buildPhases = (
+				147300000000000000000041 /* Sources */,
+				147300000000000000000042 /* Frameworks */,
+				147300000000000000000043 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = IdentityCode;
+			productName = IdentityCode;
+			productReference = 14730000000000000000001A;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		147300000000000000000051 /* Project object */ = {
+			isa = PBXProject;
+			attributes = { LastSwiftUpdateCheck = 1600; LastUpgradeCheck = 1600; };
+			buildConfigurationList = 147300000000000000000064;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = zh_CN;
+			hasScannedForEncodings = 0;
+			knownRegions = (zh_CN, Base,);
+			mainGroup = 147300000000000000000021;
+			productRefGroup = 147300000000000000000023;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (147300000000000000000031 /* IdentityCode */,);
+		};
+/* End PBXProject section */
+
+/* Begin PBXBuildPhase sections */
+		147300000000000000000041 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (147300000000000000000001, 147300000000000000000002,);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		147300000000000000000042 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		147300000000000000000043 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				147300000000000000000003,
+				147300000000000000000004,
+				147300000000000000000005,
+				147300000000000000000006,
+				147300000000000000000007,
+				147300000000000000000008,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXBuildPhase sections */
+
+/* Begin XCBuildConfiguration section */
+		147300000000000000000061 /* Debug target */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.local.identitycode;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		147300000000000000000062 /* Release target */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.local.identitycode;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		147300000000000000000065 /* Debug project */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		147300000000000000000066 /* Release project */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		147300000000000000000063 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (147300000000000000000061, 147300000000000000000062,);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		147300000000000000000064 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (147300000000000000000065, 147300000000000000000066,);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 147300000000000000000051 /* Project object */;
+}
